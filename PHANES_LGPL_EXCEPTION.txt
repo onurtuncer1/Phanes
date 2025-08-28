@@ -1,0 +1,13 @@
+PHANES Exception (version 1.0) to GNU LGPL version 2.1
+
+As a special exception to the GNU Lesser General Public License version 2.1, you may distribute object code (i.e., compiled binaries) 
+of a “work that uses the Library” which incorporates material from the Library’s header files (including inline functions, templates, 
+or other code intended to be used from headers), under terms of your choice, provided that both of the following conditions are met:
+
+Notice Requirement
+You give prominent notice in the supporting documentation for the work that it makes use of, or is based on, facilities provided by 
+the Library.
+
+Preservation of License Rights
+You comply with the terms of the GNU LGPL version 2.1 with respect to the Library itself, and nothing in this exception purports to limit 
+or alter the rights granted by that license with respect to the Library or any derivative works thereof.
