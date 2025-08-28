@@ -1,0 +1,8 @@
+/home/melina/dev/cad/Phanes/build/gcc-release/CMakeFiles/Phanes.dir
+/home/melina/dev/cad/Phanes/build/gcc-release/CMakeFiles/test.dir
+/home/melina/dev/cad/Phanes/build/gcc-release/CMakeFiles/edit_cache.dir
+/home/melina/dev/cad/Phanes/build/gcc-release/CMakeFiles/rebuild_cache.dir
+/home/melina/dev/cad/Phanes/build/gcc-release/test/CMakeFiles/Sandbox.dir
+/home/melina/dev/cad/Phanes/build/gcc-release/test/CMakeFiles/test.dir
+/home/melina/dev/cad/Phanes/build/gcc-release/test/CMakeFiles/edit_cache.dir
+/home/melina/dev/cad/Phanes/build/gcc-release/test/CMakeFiles/rebuild_cache.dir

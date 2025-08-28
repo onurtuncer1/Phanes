@@ -1,0 +1,5 @@
+# ninja log v5
+0	28	1756384361774362226	CMakeFiles/Phanes.dir/src/Application.cpp.o	168afd7e0e4a79f5
+0	10	1756384385165021491	libPhanes.a	47166e8e6b247691
+0	20	1756384385174021743	test/CMakeFiles/Sandbox.dir/SandboxApp.cpp.o	f2a96cae76e75875
+20	59	1756384385212022804	test/Sandbox	f668982b5534b3a9
